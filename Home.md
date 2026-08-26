@@ -48,3 +48,11 @@ Home base da wiki tecnica do submodulo `ui-tests`.
 ## Contexto
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
+
+## Smoke helpers
+
+| Página | O que documenta |
+| --- | --- |
+| [Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao) | Login ADMIN + DeviceConfig PDV/DISPLAY/PRINT + switchApp (flowchart 1) |
+
+Catálogo de fluxos (app): [Smoke Test Flows](https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows).
